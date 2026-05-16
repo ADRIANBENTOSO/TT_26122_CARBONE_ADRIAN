@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Café de Especialidad - Etiopía",
+    "description": "Bolsa de 250g. Notas cítricas y florales con cuerpo ligero. Tostado natural.",
+    "price": 12500,
+    "image": "/img/productos/cafe-etiopia.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Croissant de Almendras",
+    "description": "Clásica pieza de pastelería francesa rellena de crema de almendras y decorada con láminas tostadas.",
+    "price": 3200,
+    "image": "/img/productos/croissant.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Pack Cápsulas Compatibles",
+    "description": "Caja de 10 unidades de intensidad 9. Mezcla de granos arábicos y robusta.",
+    "price": 6800,
+    "image": "/img/productos/capsulas.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Té Hebras Earl Grey",
+    "description": "Lata de 50g. Té negro premium aromatizado con aceite de bergamota orgánica.",
+    "price": 9500,
+    "image": "/img/productos/te-hebras.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Molino de Café Manual",
+    "description": "Muelas cerámicas ajustables para distintos tipos de molienda (prensa, filtro o espresso).",
+    "price": 45000,
+    "image": "/img/productos/molino.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Alfajor de Pistacho",
+    "description": "Alfajor artesanal relleno de crema de pistacho y bañado en chocolate blanco.",
+    "price": 2800,
+    "image": "/img/productos/alfajor-pistacho.jpg"
+  }
+]
